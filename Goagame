@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Goa OK Game - Official</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff512f, #dd2476);
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            padding: 50px 20px;
+        }
+
+        h1 {
+            font-size: 38px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        .bonus-box {
+            background: white;
+            color: black;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 25px auto;
+            width: 85%;
+            max-width: 400px;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background: gold;
+            color: black;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 20px;
+            margin-top: 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: orange;
+            transform: scale(1.05);
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🎰 Welcome to Goa OK Game</h1>
+    <p>Play Daily & Win Real Cash Instantly!</p>
+
+    <div class="bonus-box">
+        🎁 Get ₹500 Welcome Bonus <br>
+        💰 Daily Earning Opportunity
+    </div>
+
+    <a href="http://www.goaok.link/#/register?invitationCode=462186749279" class="btn">
+        Register & Start Earning
+    </a>
+
+    <footer>
+        18+ Only | Play Responsibly <br>
+        © 2026 Goa OK Game Promotion Page
+    </footer>
+</div>
+
+</body>
+</html>
